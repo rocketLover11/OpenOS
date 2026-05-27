@@ -1,0 +1,12 @@
+build/
+
+*.o
+*.a
+*.so
+*.dll
+*.elf
+*.bin
+
+*.efi
+*.img
+*.iso
